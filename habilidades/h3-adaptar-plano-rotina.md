@@ -14,22 +14,14 @@ Distribui as tarefas do plano de ação nos blocos de tempo semanais da pessoa, 
 
 1. Pergunte quantos dias e horas por semana a pessoa pode dedicar ao objetivo.
 2. Sugira blocos fixos (dia da semana + horário) para cada tipo de atividade.
-3. Atribua as tarefas do plano de ação aos blocos, começando pelas de maior prioridade.
+3. Atribua as tarefas do plano de ação aos blocos, respeitando dependências e prazos e, depois, a prioridade.
 4. Apresente a rotina semanal em tabela pronta para o banco "Rotina" do Notion.
 5. Lembre que a rotina deve ser realista: deixe folga para imprevistos.
 
-## Teste com o estudo de caso
+## Ajustes após o teste
 
-**Disponibilidade fictícia da pessoa:** 6 horas por semana, à noite, de segunda a sexta.
+- Pergunte o horário de início, reserve folga e avise quando uma tarefa não couber nas condições do horário (por exemplo, gravar com luz natural à noite).
 
-**Resposta da IA — Rotina semanal sugerida:**
+## Teste
 
-| Dia | Bloco | Atividade | Objetivo | Concluído |
-|---|---|---|---|---|
-| Segunda | 19h–20h | Planejamento dos módulos | Mini-curso de fotografia com celular | ⬜ |
-| Terça | 19h–20h | Escrever roteiro das aulas | Mini-curso de fotografia com celular | ⬜ |
-| Quarta | 19h–21h | Gravar aulas com o celular | Mini-curso de fotografia com celular | ⬜ |
-| Quinta | 19h–20h30 | Editar vídeos | Mini-curso de fotografia com celular | ⬜ |
-| Sexta | 19h–19h30 | Revisar e ajustar plano | Mini-curso de fotografia com celular | ⬜ |
-
-A IA também sugere: "Reserve as manhãs de sábado como folga de recuperação, caso algum bloco da semana não dê certo."
+Resposta obtida com a versão anterior destes ajustes: [demo/h3.md](../demo/h3.md).

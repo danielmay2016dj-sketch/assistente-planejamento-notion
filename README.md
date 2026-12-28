@@ -25,19 +25,19 @@ O assistente resolve isso ao unir um **Planner estruturado no Notion** com **hab
 
 - **Serve para qualquer objetivo:** as habilidades são escritas de forma genérica (não dependem do estudo de caso), então o próximo objetivo começa com o método já pronto.
 - **Quatro partes obrigatórias do desafio cobertas:** plano de ação, rotina, obstáculos e acompanhamento, todos relacionados por um banco central de Objetivos.
-- **Baixa dependência de ferramentas:** funciona no Notion plano gratuito e em qualquer IA de conversa (ChatGPT, Claude ou similar), sem necessidade de plugin ou integração paga.
+- **Instruções em texto simples:** podem ser levadas para Notion AI ou ChatGPT (ainda não testado nesses dois).
 - **Método encadeado:** a saída de cada habilidade é a entrada da seguinte.
 
 ---
 
-## Recursos do Notion e do ChatGPT usados (e por quê)
+## Recursos do Notion e de IA usados (e por quê)
 
 | Recurso | Como é usado | Por que escolhi |
 |---|---|---|
 | Notion — bancos de dados | Cinco bancos relacionados (Objetivos, Plano de Ação, Rotina, Obstáculos e Alternativas, Acompanhamento) | O plano gratuito do Notion permite bancos de dados com relações, suficientes para o método |
 | Notion — relações | Cada tarefa, bloco de rotina, obstáculo e check-in se vincula ao objetivo | Cria uma fonte única de verdade e permite filtrar "tarefas pendentes deste objetivo" |
 | Notion — propriedades (seleção, checkbox, data, número) | Status, prioridade, probabilidade, impacto, progresso %, conclusão | Dá estrutura visível e filtragem rápida sem precisar de fórmulas complexas |
-| ChatGPT (ou outra IA de conversa) | Executa as habilidades respondendo em linguagem natural | Não exige plugin do Notion nem integração paga; funciona com um pedido detalhado por conversa |
+| Claude (IA de conversa) | Executa as habilidades respondendo em linguagem natural | Foi onde as habilidades foram testadas; o conector do Notion permitiu montar o Planner sem copiar e colar |
 | Habilidades reutilizáveis | Instruções salvas que ensinam a IA quando e como responder | Evita repetir prompts a cada conversa; o método fica pronto para o próximo objetivo |
 
 ---
@@ -51,7 +51,7 @@ Cada habilidade tem: nome, descrição, quando usar e instruções de resposta p
 3. **Adaptar o plano à rotina** — distribui as tarefas em blocos semanais realistas.
 4. **Antecipar obstáculos e definir alternativas** — lista problemas com probabilidade/impacto e cria um Plano B para cada um.
 5. **Revisar o progresso** — conduz o check-in semanal com percentual de progresso, o que funcionou e o que ajustar.
-6. **Revisão semanal agendada** (extra) — lê os objetivos ativos e prepara a semana seguinte.
+6. **Revisão semanal** (extra) — lê os objetivos ativos e prepara a semana seguinte.
 
 Os arquivos detalhados de cada habilidade estão em `habilidades/`.
 
@@ -75,17 +75,12 @@ Detalhe completo em `notion/estrutura-planner.md`.
 
 ## Demonstração prática
 
-Estudo de caso fictício: **mini-curso de fotografia com celular para iniciantes** (carreira/negócio), com lançamento previsto para 30/06/2027.
+Objetivo fictício: **mini-curso de fotografia com celular para iniciantes**, com lançamento até 30/06/2027. O Planner foi montado no Notion com as respostas do teste.
 
-O estudo de caso aplica as seis habilidades ao mesmo objetivo. Exemplo da resposta esperada na **H2 — Transformar o objetivo em plano de ação**:
+As seis habilidades foram testadas uma vez no Claude. Trecho da resposta da H5:
 
-| Tarefa | Etapa | Prioridade | Prazo | Tempo |
-|---|---|---|---|---|
-| Definir os 4 módulos do curso | Planejamento | Alta | 15/02/2027 | 3h |
-| Escrever roteiro das aulas do Módulo 1 | Conteúdo | Alta | 20/02/2027 | 4h |
-| Gravar aulas do Módulo 1 com celular | Produção | Alta | 28/02/2027 | 6h |
-| Editar vídeos e exportar | Produção | Média | 05/03/2027 | 5h |
+| Semana | Plano | Horas |
+|---|---|---|
+| 50% (1 de 2 tarefas) | 4,5% (1 de 22) | 4h de 5h |
 
-A demonstração completa, com todas as habilidades e a coerência entre elas (objetivo → plano → rotina → obstáculos → acompanhamento → revisão semanal), está em `demo/estudo-de-caso.md`.
-
-Todos os dados da demonstração são fictícios.
+Respostas completas em [demo/estudo-de-caso.md](demo/estudo-de-caso.md). O teste apontou falhas, como campos que uma habilidade esperava e a anterior não criava, e as instruções foram ajustadas.

@@ -18,14 +18,11 @@ Lista possíveis problemas que podem atrapalhar o plano, avalia probabilidade e 
 4. Apresente em tabela pronta para o banco "Obstáculos e Alternativas" do Notion.
 5. Foque nos obstáculos de probabilidade média/alta e impacto médio/alto.
 
-## Teste com o estudo de caso
+## Ajustes após o teste
 
-**Resposta da IA — Obstáculos e alternativas:**
+- Não pergunte de novo o que o usuário já contou.
+- Registre cada obstáculo com Status "Aberto" e um gatilho que diga quando acionar o Plano B.
 
-| Obstáculo | Probabilidade | Impacto | Plano B / Alternativa | Status |
-|---|---|---|---|---|
-| Não tenho tripé para gravar as aulas | Média | Média | Apoiar o celular em uma pilha de livros ou caixa | Aberto |
-| Iluminação ruim à noite | Alta | Média | Gravar perto da janela com luz natural ou usar abajur branco difuso | Aberto |
-| Ficar sem tempo nas semanas de trabalho | Média | Alta | Gravar em blocos menores de 30 min nos finais de semana | Aberto |
-| Edição demorar mais que o esperado | Média | Baixa | Simplificar a edição (cortes diretos, sem efeitos) | Aberto |
-| Baixo interesse inicial nas matrículas | Baixa | Alta | Oferecer a primeira aula grátis como amostra | Aberto |
+## Teste
+
+Resposta obtida com a versão anterior destes ajustes: [demo/h4.md](../demo/h4.md).

@@ -27,11 +27,11 @@ Quebra o objetivo em tarefas executáveis.
 |---|---|---|
 | Tarefa | Título | Gravar aula 1: composição e regra dos terços |
 | Objetivo | Relação | Mini-curso de fotografia com celular |
-| Etapa | Seleção | Módulo 1 |
+| Etapa | Seleção | Validação |
 | Prioridade | Seleção | Alta |
 | Prazo | Data | 15/02/2027 |
 | Status | Seleção | Não iniciado / Em andamento / Feito |
-| Tempo estimado | Número | 2 (horas) |
+| Tempo estimado (h) | Número | 2 |
 
 ## Banco de dados 3 — Rotina
 
@@ -40,7 +40,7 @@ Adapta o plano à rotina semanal da pessoa.
 | Propriedade | Tipo | Exemplo |
 |---|---|---|
 | Dia da semana | Seleção | Segunda-feira |
-| Bloco horário | Seleção | Noite (19h–20h) |
+| Bloco horário | Texto | Noite (19h–20h) |
 | Atividade | Título | Estudar módulo 1 do curso |
 | Objetivo | Relação | Mini-curso de fotografia com celular |
 | Concluído | Checkbox | ⬜ |
@@ -54,7 +54,7 @@ Antecipa problemas e define o Plano B.
 | Obstáculo | Título | Não tenho tripé para gravar as aulas |
 | Probabilidade | Seleção | Média |
 | Impacto | Seleção | Média |
-| Plano B / Alternativa | Texto | Apoiar o celular em uma pilha de livros |
+| Plano B | Texto | Apoiar o celular em uma pilha de livros |
 | Status | Seleção | Aberto / Mitigado / Resolvido |
 | Objetivo | Relação | Mini-curso de fotografia com celular |
 
@@ -66,7 +66,7 @@ Registra o progresso em check-ins semanais.
 |---|---|---|
 | Check-in semanal | Título | Semana 1 |
 | Data | Data | 12/02/2027 |
-| Progresso (%) | Número | 13 |
+| Progresso (%) | Número | 4,5 |
 | O que funcionou | Texto | Defini os 4 módulos |
 | O que ajustar | Texto | Melhorar a iluminação das gravações |
 | Objetivo | Relação | Mini-curso de fotografia com celular |
