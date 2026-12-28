@@ -85,3 +85,7 @@ As seis habilidades foram testadas uma vez no Claude. Trecho da resposta da H5:
 | 50% (1 de 2 tarefas) | 4,5% (1 de 22) | 4h de 5h |
 
 Respostas completas em [demo/estudo-de-caso.md](demo/estudo-de-caso.md). O teste apontou falhas, como campos que uma habilidade esperava e a anterior não criava, e as instruções foram ajustadas.
+
+### Planner no Notion
+
+![Banco Plano de Ação com as tarefas do estudo de caso](imagens/plano-de-acao.png)
