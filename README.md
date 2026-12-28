@@ -39,6 +39,7 @@ O assistente resolve isso ao unir um **Planner estruturado no Notion** com **hab
 | Notion — propriedades (seleção, checkbox, data, número) | Status, prioridade, probabilidade, impacto, progresso %, conclusão | Dá estrutura visível e filtragem rápida sem precisar de fórmulas complexas |
 | Claude (IA de conversa) | Executa as habilidades respondendo em linguagem natural | Foi onde as habilidades foram testadas; o conector do Notion permitiu montar o Planner sem copiar e colar |
 | Habilidades reutilizáveis | Instruções salvas que ensinam a IA quando e como responder | Evita repetir prompts a cada conversa; o método fica pronto para o próximo objetivo |
+| Notion — Skills | As seis habilidades estão salvas como páginas marcadas como skill | Ficam junto do Planner e podem ser reutilizadas sem repetir o prompt |
 
 ---
 
