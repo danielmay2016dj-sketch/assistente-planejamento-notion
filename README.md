@@ -25,7 +25,7 @@ O assistente resolve isso ao unir um **Planner estruturado no Notion** com **hab
 
 - **Serve para qualquer objetivo:** as habilidades são escritas de forma genérica (não dependem do estudo de caso), então o próximo objetivo começa com o método já pronto.
 - **Quatro partes obrigatórias do desafio cobertas:** plano de ação, rotina, obstáculos e acompanhamento, todos relacionados por um banco central de Objetivos.
-- **Instruções em texto simples:** podem ser levadas para Notion AI ou ChatGPT (ainda não testado nesses dois).
+- **Instruções em texto simples:** podem ser levadas para Notion AI ou ChatGPT (o check-in semanal também foi testado no Notion AI; no ChatGPT, não).
 - **Método encadeado:** a saída de cada habilidade é a entrada da seguinte.
 
 ---
@@ -89,3 +89,15 @@ Respostas completas em [demo/estudo-de-caso.md](demo/estudo-de-caso.md). O teste
 ### Planner no Notion
 
 ![Banco Plano de Ação com as tarefas do estudo de caso](imagens/plano-de-acao.png)
+
+![Banco Rotina com os cinco blocos semanais](imagens/rotina.png)
+
+![Banco Obstáculos e Alternativas](imagens/obstaculos.png)
+
+![Banco Acompanhamento com o check-in da Semana 1](imagens/acompanhamento.png)
+
+### Habilidade respondendo no Notion AI
+
+Check-in semanal pedido ao Notion AI depois dos ajustes nas instruções. Ele calculou 4,5% (1 de 22 tarefas), evitou criar um registro duplicado e apontou um status incorreto no objetivo, corrigido em seguida. Como o teste foi feito em 28/12/2026, fora do calendário fictício de 2027, a resposta sugere essa data para o check-in.
+
+![Resposta do Notion AI ao check-in semanal](imagens/habilidade-revisar-progresso.png)

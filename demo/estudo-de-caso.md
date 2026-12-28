@@ -1,6 +1,6 @@
 # Demonstração: mini-curso de fotografia com celular
 
-Dados fictícios. As seis habilidades foram executadas em 28/12/2026 por um agente do **Claude**, uma única vez, em sequência, recebendo só as instruções (sem respostas de exemplo). O agente leu as seis antes de começar. Os ajustes feitos depois ainda não foram retestados.
+Dados fictícios. As seis habilidades foram executadas em 28/12/2026 por um agente do **Claude**, uma única vez, em sequência, recebendo só as instruções (sem respostas de exemplo). O agente leu as seis antes de começar. Depois dos ajustes, só o check-in semanal (H5) foi repetido, no Notion AI (ver o print no README).
 
 | Etapa | Resposta |
 |---|---|
