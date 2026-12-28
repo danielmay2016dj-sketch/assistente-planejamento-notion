@@ -88,6 +88,8 @@ Respostas completas em [demo/estudo-de-caso.md](demo/estudo-de-caso.md). O teste
 
 ### Planner no Notion
 
+![Banco Objetivos, central do Planner, com suas relações](imagens/objetivos.png)
+
 ![Banco Plano de Ação com as tarefas do estudo de caso](imagens/plano-de-acao.png)
 
 ![Banco Rotina com os cinco blocos semanais](imagens/rotina.png)
